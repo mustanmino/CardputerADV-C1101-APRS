@@ -6,6 +6,8 @@
  
  This is my first attempt to create a github page. Please inform me if anything is missing in the files.
 
+For installation: **TB1ZEP_APRS_433800_app.bin** add this file to your sd card and install with m5launcher.
+
  Sources:
  https://github.com/jgromes/RadioLib
  
